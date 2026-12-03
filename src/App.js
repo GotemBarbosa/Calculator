@@ -163,8 +163,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1 className="title">Calculator</h1>
-
+<h1 className="title">Shameer's Calculator</h1>
       <div className="calculator">
         <div className="calculator-content">
           <div className="display">
